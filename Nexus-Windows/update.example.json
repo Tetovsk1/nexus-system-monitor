@@ -1,0 +1,8 @@
+{
+  "version": "0.1 Pre-Release R21.1",
+  "url": "NexusUpdate-0.1-Pre-Release-R21.1.zip",
+  "sha256": "REPLACE_WITH_GENERATED_SHA256_HEX",
+  "signature": "REPLACE_WITH_ED25519_SIGNATURE_OF_MANIFEST",
+  "notes": "Release notes shown in the app before installing.",
+  "generated": "2026-12-28T00:00:00"
+}

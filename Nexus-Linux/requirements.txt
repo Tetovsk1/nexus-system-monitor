@@ -1,0 +1,3 @@
+# Nexus Pulse — dependências Python (interface gráfica)
+# O instalador instala automaticamente se faltar.
+pyside6-essentials

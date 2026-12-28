@@ -1,0 +1,266 @@
+{
+  "config_format_version": 3,
+  "fan_curve": [
+    [
+      20.0,
+      30.0
+    ],
+    [
+      25.0,
+      45.0
+    ],
+    [
+      30.0,
+      60.0
+    ],
+    [
+      35.0,
+      75.0
+    ],
+    [
+      40.0,
+      88.0
+    ],
+    [
+      45.0,
+      96.0
+    ],
+    [
+      50.0,
+      100.0
+    ]
+  ],
+  "pump_speed": 100,
+  "pump_max_rpm": 3200,
+  "fan_max_rpm": 2000,
+  "led_mode": "fixed",
+  "led_speed": "normal",
+  "led_channel": "sync",
+  "led_direction": "forward",
+  "led_colors": [
+    "#ff2d95",
+    "#7a5cff",
+    "#00d4ff"
+  ],
+  "refresh_seconds": 1.0,
+  "temperature_unit": "celsius",
+  "thresholds": {
+    "liquid_warn": 45,
+    "liquid_crit": 50,
+    "cpu_warn": 85,
+    "cpu_crit": 95,
+    "ram_warn": 55.0,
+    "ram_crit": 65.0,
+    "gpu_warn": 80,
+    "gpu_crit": 90.0,
+    "hotspot_warn": 85.0,
+    "hotspot_crit": 105,
+    "vram_warn": 85,
+    "vram_crit": 95.0,
+    "ram_usage_warn": 80,
+    "ram_usage_crit": 95,
+    "gpu_usage_warn": 80,
+    "gpu_usage_crit": 95,
+    "vram_usage_warn": 80,
+    "vram_usage_crit": 95
+  },
+  "theme": {
+    "bg": "#08080d",
+    "card_bg": "#12121b",
+    "text": "#eaeaf4",
+    "muted": "#8e8eaa",
+    "good": "#34d399",
+    "warn": "#fbbf24",
+    "crit": "#f87171",
+    "accent": "#8b5cf6",
+    "palette_version": 2
+  },
+  "component_names": {
+    "cpu": "",
+    "gpu": "",
+    "memory": "",
+    "dimms": {
+      "1": "",
+      "2": ""
+    },
+    "gpus": {
+      "1": "",
+      "2": ""
+    }
+  },
+  "cooling": {
+    "mode": "auto",
+    "name": "NZXT Kraken X62"
+  },
+  "ui": {
+    "scale": 100,
+    "layout": "2x2",
+    "general_preset": "normal",
+    "tour_completed": true,
+    "setup_completed": false,
+    "hidden_gpus": [],
+    "hidden_cards": [],
+    "tray_enabled": false,
+    "tray_temperature": false,
+    "notify_critical": false,
+    "customized_cards": {},
+    "collapsed": {
+      "cooling": false,
+      "cpu": false,
+      "memory": false,
+      "gpu": false,
+      "gpu2": false
+    },
+    "card_fonts": {
+      "cooling": {
+        "title": 15,
+        "label": 12,
+        "value": 14,
+        "summary": 7,
+        "secondary": 7,
+        "selector_label": 9,
+        "selector": 9,
+        "button": 9,
+        "preview": 9,
+        "icon": 16
+      },
+      "cpu": {
+        "title": 15,
+        "label": 12,
+        "value": 14,
+        "summary": 7,
+        "secondary": 7,
+        "core_label": 10,
+        "core_clock": 13,
+        "button": 9,
+        "icon": 16
+      },
+      "memory": {
+        "title": 15,
+        "label": 12,
+        "value": 14,
+        "summary": 7,
+        "secondary": 7,
+        "button": 9,
+        "icon": 16
+      },
+      "gpu": {
+        "title": 15,
+        "label": 12,
+        "value": 14,
+        "summary": 7,
+        "secondary": 7,
+        "button": 9,
+        "icon": 16
+      }
+    },
+    "metric_visibility": {
+      "cooling": {
+        "expanded": {
+          "pump": true,
+          "fan": true,
+          "liquid": true,
+          "cpu_fan": false
+        },
+        "collapsed": {
+          "pump": true,
+          "fan": true,
+          "liquid": true,
+          "cpu_fan": true
+        }
+      },
+      "cpu": {
+        "expanded": {
+          "temp": true,
+          "power": true,
+          "core_summary": true,
+          "core_entries": true
+        },
+        "collapsed": {
+          "temp": true,
+          "usage": true,
+          "clock_avg": true,
+          "power": true
+        }
+      },
+      "gpu": {
+        "expanded": {
+          "temp": true,
+          "hotspot": true,
+          "usage": true,
+          "vram_usage": true,
+          "vram_temp": true,
+          "vram_clock": true,
+          "clock": true,
+          "power": true,
+          "vram_shared": true,
+          "vram_dedicated": true
+        },
+        "collapsed": {
+          "temp": true,
+          "hotspot": true,
+          "usage": true,
+          "vram_usage": true,
+          "vram_temp": true,
+          "vram_clock": true,
+          "clock": true,
+          "power": true,
+          "vram_shared": true,
+          "vram_dedicated": true
+        }
+      },
+      "memory": {
+        "expanded": {
+          "ram_usage": true,
+          "dimm_temps": true
+        },
+        "collapsed": {
+          "ram_usage": true,
+          "dimm_temps": true,
+          "ram_power": true
+        }
+      }
+    },
+    "font_defaults_version": 7,
+    "schema_version": 13,
+    "layout_schema_version": 2
+  },
+  "cpu_view": "auto",
+  "language": "auto",
+  "start_with_windows": false,
+  "background": {
+    "mode": "theme",
+    "path": "",
+    "preset": "dark_tech",
+    "background_opacity": 60,
+    "card_transparency": 30
+  },
+  "backup_retention": 1,
+  "update": {
+    "manifest_url": "",
+    "channel": "beta"
+  },
+  "kraken_control": {
+    "auto_apply": true,
+    "fan_mode": "curve"
+  },
+  "debug": {
+    "enabled": false,
+    "cooling": "kraken",
+    "cpu_preset": "ryzen_7_5800x",
+    "custom_p_cores": 8,
+    "custom_e_cores": 16,
+    "custom_standard_cores": 8,
+    "core_view": "auto",
+    "gpu_load": 65,
+    "ram_modules": 2,
+    "ram_usage_pct": 45,
+    "extra_colors": [
+      "#ff2d95",
+      "#7a5cff",
+      "#00d4ff"
+    ]
+  },
+  "_ui_language": "pt",
+  "fan_fixed_speed": 100
+}

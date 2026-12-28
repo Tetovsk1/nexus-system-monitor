@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Configuração pessoal / runtime
+nexus_config.json
+!Nexus-Linux/nexus_config.json
+!Nexus-Windows/nexus_config.json
+nexus_config.backup-*.json
+kraken_config*.json
+*.log
+/update.json
+NexusUpdate-*.zip
+
+# Builds e artefactos
+backup-*/
+backup-update-*/
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
